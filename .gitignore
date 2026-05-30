@@ -1,0 +1,10 @@
+# Python specific
+__pycache__/
+.venv/
+
+# Project specific
+tokens.json
+skin-system.db
+
+# Temporary for development
+/frontend
